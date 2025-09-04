@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module test_bowling_game</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">test_bowling_game</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Can%20%20abhy%5Conedrive%20-%20whitecliffe%20college%5Cdesktop%5Cbowling_project%5Ctest_bowling_game.py">c:\users\an  abhy\onedrive - whitecliffe college\desktop\bowling_project\test_bowling_game.py</a></td></tr></table>
+    <p><span class="code">test_bowling_game.py<br>
+&nbsp;<br>
+Author:&nbsp;Abinash&nbsp;Vibin<br>
+Description:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Unit&nbsp;tests&nbsp;for&nbsp;the&nbsp;BowlingGame&nbsp;class.<br>
+&nbsp;<br>
+This&nbsp;module&nbsp;uses&nbsp;pytest-style&nbsp;test&nbsp;functions&nbsp;to&nbsp;verify&nbsp;correctness&nbsp;of<br>
+the&nbsp;BowlingGame&nbsp;implementation.&nbsp;It&nbsp;covers&nbsp;scenarios&nbsp;such&nbsp;as:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Gutter&nbsp;game<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;All&nbsp;ones<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Spares<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Strikes<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Perfect&nbsp;game<br>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Regular&nbsp;open-frame&nbsp;games</span></p>
+<p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-roll_many"><strong>roll_many</strong></a>(game, pins_list)</dt><dd><span class="code">Helper&nbsp;function&nbsp;to&nbsp;roll&nbsp;a&nbsp;sequence&nbsp;of&nbsp;pins.<br>
+&nbsp;<br>
+Parameters<br>
+----------<br>
+game&nbsp;:&nbsp;BowlingGame<br>
+&nbsp;&nbsp;&nbsp;&nbsp;The&nbsp;BowlingGame&nbsp;instance&nbsp;under&nbsp;test.<br>
+pins_list&nbsp;:&nbsp;list[int]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;A&nbsp;list&nbsp;of&nbsp;integers&nbsp;representing&nbsp;the&nbsp;number&nbsp;of&nbsp;pins&nbsp;knocked&nbsp;down<br>
+&nbsp;&nbsp;&nbsp;&nbsp;in&nbsp;each&nbsp;roll.</span></dd></dl>
+ <dl><dt><a name="-test_all_ones"><strong>test_all_ones</strong></a>()</dt><dd><span class="code">Test&nbsp;a&nbsp;game&nbsp;of&nbsp;all&nbsp;ones&nbsp;(20&nbsp;rolls&nbsp;of&nbsp;1).<br>
+Expected&nbsp;score:&nbsp;20</span></dd></dl>
+ <dl><dt><a name="-test_all_spares_fives"><strong>test_all_spares_fives</strong></a>()</dt><dd><span class="code">Test&nbsp;all&nbsp;spares&nbsp;with&nbsp;5&nbsp;pins&nbsp;each&nbsp;roll&nbsp;(21&nbsp;rolls&nbsp;of&nbsp;5).<br>
+Expected&nbsp;score:&nbsp;150</span></dd></dl>
+ <dl><dt><a name="-test_gutter_game"><strong>test_gutter_game</strong></a>()</dt><dd><span class="code">Test&nbsp;a&nbsp;gutter&nbsp;game&nbsp;(20&nbsp;rolls&nbsp;of&nbsp;0).<br>
+Expected&nbsp;score:&nbsp;0</span></dd></dl>
+ <dl><dt><a name="-test_one_spare_then_three"><strong>test_one_spare_then_three</strong></a>()</dt><dd><span class="code">Test&nbsp;a&nbsp;spare&nbsp;followed&nbsp;by&nbsp;a&nbsp;3.<br>
+Rolls:&nbsp;5,&nbsp;5,&nbsp;3,&nbsp;then&nbsp;17&nbsp;zeros<br>
+Expected&nbsp;score:&nbsp;16</span></dd></dl>
+ <dl><dt><a name="-test_one_strike_then_three_four"><strong>test_one_strike_then_three_four</strong></a>()</dt><dd><span class="code">Test&nbsp;a&nbsp;strike&nbsp;followed&nbsp;by&nbsp;3&nbsp;and&nbsp;4.<br>
+Rolls:&nbsp;10,&nbsp;3,&nbsp;4,&nbsp;then&nbsp;16&nbsp;zeros<br>
+Expected&nbsp;score:&nbsp;24</span></dd></dl>
+ <dl><dt><a name="-test_perfect_game"><strong>test_perfect_game</strong></a>()</dt><dd><span class="code">Test&nbsp;a&nbsp;perfect&nbsp;game&nbsp;(12&nbsp;strikes).<br>
+Expected&nbsp;score:&nbsp;300</span></dd></dl>
+ <dl><dt><a name="-test_regular_game_from_examples"><strong>test_regular_game_from_examples</strong></a>()</dt><dd><span class="code">Test&nbsp;a&nbsp;regular&nbsp;game&nbsp;with&nbsp;mixed&nbsp;rolls&nbsp;(no&nbsp;strikes&nbsp;or&nbsp;spares).<br>
+Rolls:&nbsp;[3,4,&nbsp;2,5,&nbsp;1,6,&nbsp;4,2,&nbsp;8,1,&nbsp;7,1,&nbsp;5,3,&nbsp;2,3,&nbsp;4,3,&nbsp;2,6]<br>
+Expected&nbsp;score:&nbsp;72</span></dd></dl>
+</td></tr></table>
+</body></html>
